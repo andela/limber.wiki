@@ -1,7 +1,7 @@
 Here is a summary of our Git Workflow, which is a slight modification of the workflow described [here](http://nvie.com/posts/a-successful-git-branching-model/)
 
 ## Commit Messages
-- Most, if not all commit messages should have a subject and a body - see these[ 5 tips of a good commit message](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message).
+- Most, if not all commit messages should have a subject and a body - see these[ 5 tips ](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message)of a good commit message.
 - Make reference to the **_Github issue number_** and **_Pivotal Tracker Story ID_** in the body of the commit message.
 
 On the shell type
