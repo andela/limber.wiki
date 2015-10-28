@@ -1,4 +1,3 @@
-## Git Workflow
 Here is a summary of our Git Workflow, which is a slight modification of the workflow described [here](http://nvie.com/posts/a-successful-git-branching-model/)
 
 ## Commit Messages
