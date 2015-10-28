@@ -6,7 +6,7 @@ Here is a summary of our Git Workflow, which is a slight modification of the wor
 
 On the shell type
 ```shell
-$git commit
+$ git commit
 ```
 and press enter. 
 
@@ -31,7 +31,7 @@ this will allow people to know what our page is about
 
 To change the default editor for editing git commits to e.g **nano**, type the following on the shell
 ```shell
-$git config --global core.editor nano
+$ git config --global core.editor nano
 ```
 and press enter
 
@@ -63,10 +63,10 @@ $ git push origin --delete feature/myfeature
 ```
 (b) And, on Local:
 ```
-git branch --delete feature/myfeature
+$ git branch --delete feature/myfeature
 ```
 or
 
 ```
-git branch -D feature/myfeature
+$ git branch -D feature/myfeature
 ```
