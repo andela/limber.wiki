@@ -1,6 +1,6 @@
 # Welcome to the `autoenv` wiki!
 
-* Whenever a user `cd`'s into a folder containing a `.env` file, `autoenv` will run the commands in that file (if any).
+* Whenever a user `cd`'s into a `directory` containing a `.env` file, `autoenv` will run the commands in that file (if any).
 * For the purposes of this project, the `.env` file should contain an export of the `DATABASE_URL` environment variable at the very least.
 * The `DATABASE_URL` environment variable should be set as follows (__there is no space at the equals sign__)
 
